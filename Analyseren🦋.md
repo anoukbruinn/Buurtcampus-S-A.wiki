@@ -13,3 +13,9 @@ Dit zijn de userstories
 * "Als buurtbewoner wil ik kunnen zien welke stekjes momenteel in de stekjeskast zitten, zodat ik kan overwegen een stekje om te ruilen"
 
 * "Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier"
+
+Wij hebben hieruit besloten om allebei aan 1 te werken. ik ga werken aan "Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier" en Suus gaat werken aan "Als buurtbewoner wil ik informatie vinden over de positieve bijdrage van planten op de leefomgeving, zodat ik gemotiveerd raak stekjes te planten in mijn omgeving"
+
+Wij hebben hiervoor gekozen zodat we op deze manier allebei wat leren van het deel wat wij willen leren. Ik zou namelijk echt goed willen weten over posten. Ik weet wel hoe het moet, maar wil het nog beter weten. 
+
+Daarna gaan we ook nog aan de derde werken.
