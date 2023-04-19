@@ -21,3 +21,8 @@ Wij hebben hieruit besloten om allebei aan 1 te werken. ik ga werken aan "Als bu
 Wij hebben hiervoor gekozen zodat we op deze manier allebei wat leren van het deel wat wij willen leren. Ik zou namelijk echt goed willen weten over posten. Ik weet wel hoe het moet, maar wil het nog beter weten. 
 
 Daarna gaan we ook nog aan de derde werken.
+
+
+***
+
+We hebben meerdere branches aangemaakt, zodat we aan de hand van pull request makkelijk ons werk kunnen verdelen en elkaar niet lastig hoeven te vallen of elkaars werk verwijderen.
