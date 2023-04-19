@@ -1,5 +1,7 @@
 ## Performance matters optimezed website
 
+### Dinsdag 18 april
+
 Om te beginnen met deze opdracht hebben wij als eerste een Team canvas gemaakt.
 
 <img width="800" alt="Scherm­afbeelding 2023-04-18 om 13 43 00" src="https://user-images.githubusercontent.com/112856687/232767628-e3a7e943-e801-470b-98a4-72b1137ac554.png">
