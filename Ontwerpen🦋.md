@@ -1,4 +1,4 @@
-Woensdag 19 april 
+### Woensdag 19 april 
 
 Vandaag hebben wij een styleguide gemaakt, hierin staat alle informatie zoals de kleur, lettertype en logo. 
 
