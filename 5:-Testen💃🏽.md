@@ -1,1 +1,1 @@
-bezig..
+Wij testen in het begin de website elke keer uit, aan de hand van npm start kunnen we naar het internet met een link van localhost. Hier kunnen we zien wat er veranderd en of het nog werkt, maar we hebben nu een link aangemaakt in cyclic. We hebben de website live gezet en deze past zich nu daardoor ook aan en zo kunnen we het zien. Ook elke keer als we een pull request hebben gedaan en de branches worden toegevoegd aan de main gaat dit dan automatisch. 
