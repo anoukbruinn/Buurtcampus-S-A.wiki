@@ -11,3 +11,8 @@ Vandaag hebben wij een styleguide gemaakt, hierin staat alle informatie zoals de
 wij hebben in figma een design gemaakt, hier staat ook de styleguide in. 
 
 [Figma designs](https://www.figma.com/file/eqcCicsoE9eimwFd91wT7X/optimized-website?node-id=0-1&t=iFAewAAGmXDPliF3-0)
+
+### Workshop Perceived Performance
+
+Perceived Performance staat voor hoe snel een website voor de gebruiker lijkt.
+
