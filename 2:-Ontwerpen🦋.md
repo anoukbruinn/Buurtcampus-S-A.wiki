@@ -16,3 +16,8 @@ wij hebben in figma een design gemaakt, hier staat ook de styleguide in.
 
 Perceived Performance staat voor hoe snel een website voor de gebruiker lijkt.
 
+Naast Perceived Performance is er in deze workshop ook uitleg geweest over Skeleton screens. 
+
+De skeleton screens hebben we ook gemaakt in Figma.
+
+
