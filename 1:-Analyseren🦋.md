@@ -25,4 +25,4 @@ Daarna gaan we ook nog aan de derde werken.
 
 ***
 
-We hebben meerdere branches aangemaakt, zodat we aan de hand van pull request makkelijk ons werk kunnen verdelen en elkaar niet lastig hoeven te vallen of elkaars werk verwijderen.
+We hebben meerdere branches aangemaakt, zodat we aan de hand van pull request makkelijk ons werk kunnen verdelen en elkaar niet lastig hoeven te vallen of elkaars werk verwijderen. Elke keer als we iets wilde veranderen maakte we een nieuwe branch aan. 
