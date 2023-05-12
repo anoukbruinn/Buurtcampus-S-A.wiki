@@ -4,8 +4,6 @@
 
 Wij hebben voor het samenwerken elkaar tips en tops gegeven. Hieronder zijn de tips en tops te zien die wij elkaar hebben gegeven.
 
-***
-
 De tips en tops die Anouk aan Suus heeft gegeven.
 
 Tops: 
@@ -32,4 +30,10 @@ Tops:
 Tips:
 * Je code kan wat geordend worden (1 media queries en helemaal onderaan pagina)
 * Betere planning maken zodat je dingen afkomen (stekjesbieb pagina)
+
+***
+
+## Resultaat✅
+
+
 
