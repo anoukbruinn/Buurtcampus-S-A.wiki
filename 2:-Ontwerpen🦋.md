@@ -22,3 +22,10 @@ De skeleton screens hebben we ook gemaakt in Figma voor mobile versie.
 
 <img width="500" alt="Scherm­afbeelding 2023-05-11 om 15 06 56" src="https://github.com/anoukbruinn/performance-matters-optimizid-Website-S-A/assets/112856687/61ef6a20-c1c4-4b76-98a4-f5ec47eda4c5">
 
+### UI-States voor chat
+
+<img width="737" alt="Scherm­afbeelding 2023-05-26 om 11 18 17" src="https://github.com/anoukbruinn/performance-matters-optimizid-Website-S-A/assets/112856687/1804e87b-1abe-4101-a17e-a9be7bc66a92">
+
+<img width="737" alt="Scherm­afbeelding 2023-05-26 om 11 18 06" src="https://github.com/anoukbruinn/performance-matters-optimizid-Website-S-A/assets/112856687/d00203f1-76a8-4c9c-8e73-5a7f0def57d3">
+
+<img width="554" alt="Scherm­afbeelding 2023-05-26 om 11 18 10" src="https://github.com/anoukbruinn/performance-matters-optimizid-Website-S-A/assets/112856687/038802ae-4db8-4ea9-8065-f970a0458ed1">
