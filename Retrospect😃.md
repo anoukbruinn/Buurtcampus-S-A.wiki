@@ -29,7 +29,7 @@ Tops:
 
 Tips:
 * Je code kan wat geordend worden (1 media queries en helemaal onderaan pagina)
-* Betere planning maken zodat je dingen afkomen (stekjesbieb pagina)
+
 
 ***
 
