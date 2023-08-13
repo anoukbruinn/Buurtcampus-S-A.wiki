@@ -30,3 +30,10 @@ We hebben meerdere branches aangemaakt, zodat we aan de hand van pull request ma
 ***
 
 In een van de workshops is ook uitgeleged wat Lazy load is, dit gaan wij dus ook gebruiken in onze website.
+
+### Afspraken code 
+
+* In css doen we de media querie voor de desktop versie bovenaan
+* We beginnen met mobile first
+* Per onderdeel maken we een apart deel aan in de CSS waardoor we makkelijk de styling kunnen terug vinden
+* We werken met logische namen 
